@@ -1,0 +1,22 @@
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Pytest
+.pytest_cache/
+
+# Ruff
+.ruff_cache/
+
+# Dataset and generated artifacts
+data/
+outputs/
+
+# OS files
+.DS_Store
+Thumbs.db
